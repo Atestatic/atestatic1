@@ -157,32 +157,23 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     async function startBirthdayMusic() {
-        if (!birthdayMusic) {
-            console.error("Music element not found in HTML.");
-            return;
-        }
-
-        try {
-            if (birthdayMusic.paused) {
-                birthdayMusic.volume = 0;
-                await birthdayMusic.play();
-            }
-
-            fadeMusic(0.5, 1800);
-            console.log("Birthday music is playing!");
-
-        } catch (error) {
-            console.error("Music playback failed:", error);
-        }
+    if (!birthdayMusic) {
+        console.error("Music element not found in HTML.");
+        return;
     }
 
-    if (birthdayMusic) {
-        birthdayMusic.addEventListener("error", function () {
-            console.error(
-                "Could not load Song.mp3.mp3. Check the file name and location."
-            );
-        });
+    try {
+        if (birthdayMusic.paused) {
+            birthdayMusic.volume = 0.5;
+            await birthdayMusic.play();
+        }
+
+        console.log("Birthday music is playing!");
+
+    } catch (error) {
+        console.error("Music playback failed:", error);
     }
+}
 
     // ==========================================
     // 7. OPEN THE FIRST GIFT

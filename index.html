@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise For You ♡</title>
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-decor" aria-hidden="true">
+    <span>✿</span><span>♡</span><span>✧</span>
+    <span>❀</span><span>♡</span><span>✿</span>
+  </div>
+
+  <main>
+    <section class="screen active" id="welcome">
+      <div class="welcome-card">
+        <p class="tiny-label">A LITTLE SOMETHING FOR YOU</p>
+        <div class="gift">
+          <div class="gift-bow"></div>
+          <div class="gift-lid"></div>
+          <div class="gift-box"><span>♡</span></div>
+        </div>
+        <p class="eyebrow">made with lots of love</p>
+        <h1>Oyee, <span class="person-name">Thingarii!!</span>!</h1>
+        <p class="intro">There's a little surprise waiting for you.<br>Ready to unwrap it?</p>
+        <button class="primary-btn" id="openGift">Open your surprise <span>♡</span></button>
+        <p class="bottom-note">P.S. Just for you.</p>
+      </div>
+    </section>
+
+    <section class="screen" id="birthday">
+      <div class="section-content">
+        <p class="eyebrow">NOT JUST TODAY BUT EVERYDAY IS ALL ABOUT YOU</p>
+        <h2>Happy Birthday,<br><span class="person-name italic">Emma</span>!</h2>
+        <p class="section-copy">Another year of you making this world a little brighter,my world too btw.</p>
+        <div class="cake-area">
+          <div class="candles">
+            <button class="candle" aria-label="Blow out candle"></button>
+            <button class="candle" aria-label="Blow out candle"></button>
+            <button class="candle" aria-label="Blow out candle"></button>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="hint" id="candleHint">Tap each candle to make a wish ✨</p>
+        <p class="wish hidden" id="wishMessage">May all your little wishes find their way to you. ♡</p>
+        <button class="primary-btn next-btn" data-next="balloons">Continue the surprise <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="balloons">
+      <div class="section-content">
+        <p class="eyebrow">A FEW LITTLE REMINDERS</p>
+        <h2>Things I hope<br>you never forget.</h2>
+        <p class="section-copy">Pop each balloon to uncover a little reminder.</p>
+        <div class="balloon-area">
+          <button class="balloon balloon-one" data-index="0">♡</button>
+          <button class="balloon balloon-two" data-index="1">♡</button>
+          <button class="balloon balloon-three" data-index="2">♡</button>
+          <button class="balloon balloon-four" data-index="3">♡</button>
+          <button class="balloon balloon-five" data-index="4">♡</button>
+        </div>
+        <p class="balloon-message" id="balloonMessage" aria-live="polite">Choose a balloon ♡</p>
+        <button class="primary-btn next-btn" data-next="memories">Let's look at our memories <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="memories">
+      <div class="section-content wide-content">
+        <p class="eyebrow">LITTLE MOMENTS, HEARTFUL MEMORIES</p>
+        <h2>Our little world!!</h2>
+        <p class="section-copy">A few moments that deserve their own little corner.</p>
+        <div class="memory-grid">
+          <article class="memory-card">
+            <div class="memory-photo photo-one">
+              <img src="photo1.png" alt="Our random moments" loading="lazy">
+            </div>
+            <p class="memory-caption">The first time we met..</p>
+            <small>The day that changed everything</small>
+          </article>
+          <article class="memory-card">
+            <div class="memory-photo photo-two">
+              <img src="photo2.png" alt="Our endless laughs" loading="lazy">
+            </div>
+            <p class="memory-caption">The endless memories</p>
+            <small>Only us......</small>
+          </article>
+          <article class="memory-card">
+            <div class="memory-photo photo-three">
+              <img src="photo3.png" alt="Our little adventures" loading="lazy">
+            </div>
+            <p class="memory-caption">The little outings and adventures</p>
+            <small>More memories to make together.</small>
+          </article>
+        </div>
+        <p class="memory-note">But,The best memories are still waiting to happen. ♡</p>
+        <button class="primary-btn next-btn" data-next="letter">One last thing... <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="letter">
+      <div class="section-content">
+        <p class="eyebrow">A MESSAGE FROM ME TO YOU</p>
+        <h2>Nothing much,Just a little<br>something totally heartfelt.</h2>
+        <div class="envelope-wrap">
+          <button class="envelope" id="openLetter" aria-label="Open your letter">
+            <span class="envelope-heart">♡</span>
+            <span class="envelope-hint">Tap to open</span>
+          </button>
+        </div>
+        <article class="letter-paper hidden" id="letterPaper">
+          <p class="letter-dear">ఓయ్ పాపా......</p>
+          <p>ముందుగా పుట్టినరోజు శుభాకాంక్షలు తింగరీ.
+
+నీ గురించి ఎంత చెప్పినా లేదా చేసినా తక్కువే. నీకు తెలియకుండానే నాకు ఎంతో చేశావు ఇంకా చేస్తూనే ఉంటావు నాకు తెలుసు ఆ విషయం.
+
+నా జీవితంలో చాలా ముఖ్యమైన వ్యక్తివి నువ్వు. అంటే నువ్వంటే ఎంత ఇష్టం అంటే అసలు దేవుడినే పెద్దగా పట్టించుకోని నేను నువ్వు బాగుండాలి అని కోరుకున్న ఆ రోజు ఇస్కాన్ గుడికి వెళ్ళినప్పుడు కూడా.
+
+నువ్వంటే పిచ్చే బాబూ నాకు చాలా అంటే చాలా పిచ్చి. ఇంత కాలం తర్వాత ఎందుకు అంత చేస్తాను అంటావేమో, నాకు నువ్వు కూడా నాకు ఉన్న బాధ్యతల్లో ఒకటి.
+
+మన మధ్య ఏం జరిగినా ఎంత జరిగినా నువ్వు నా తింగరి పిల్లవి నా బుజ్జికొండవి నాకు మాత్రమే......
+
+ఇంత ఇష్టపడే నీతో అహం ఏంటి రా నాకు బొంగు ఏది నీ కంటే ఎక్కువ కాదు నువ్వు దొరుకుతావు అంటే కాళ్ళ మీద పడి ఆయన క్షమించమని అడుగుతా...
+
+ఈరోజు కలిసుంటే బాగుందే కానీ పాపం పడుకుంది పిల్ల అని లేపలేదు అంతే....
+
+నువ్వంటే చాలా ఇష్టం నాన్న నాకు అందుకే ఎప్పుడు కలిసిఉండాలి అని దొబ్బుతా అంతే... కానీ నువ్వు ఎలా ఉన్నా వదిలేయను చెప్తున్నా నీకు కూడా తప్పదు....
+
+నీకు ఎప్పుడు కావాలన్నా నేను ఉంటా... నా చరవాణి ఎప్పుడు నీ రాక కోసం ఎదురుచూస్తూ ఉంటది 🤣.....
+
+నీ మీద ఉన్న అభిమానం, ఆప్యాయత, తపన అన్ని పెరుగుతాయి తప్ప తగ్గవు... నీకోసం రోజు ఇంకా మెరుగు అవ్వాలి అనే ప్రయత్నిస్తూ ఉంటా....
+
+ఇంకోటి నా బుజ్జికొండ ఏడిస్తే నేను తట్టుకోలేను అందుకే ఈ సంవత్సరం తగ్గించాలి నన్ను నువ్వు.....
+
+ఏం కంగారు జీవితం మరియు జరిగిపోయిన గతం గురించి నేను ఎప్పుడు నీ పక్కనే ఉంటా....
+
+ఇంకొక చిన్న విన్నపం... ఏంటి ఆంటీ.... నువ్వు కావాలి అంటే నన్ను తిట్టు లేదా కొట్టు కానీ వదిలేయకే బాబూ తట్టుకోలేను.....
+
+ఇంకోసారి పుట్టినరోజు శుభాకాంక్షలు ఈ సంవత్సరం కూడా నాతోనే ఉండాలి తప్పదు... అలానే అవుతాది అని మనస్ఫూర్తిగా ఆశిష్టు....</p>
+</p>
+          <p class="letter-sign"><br>నీ పంది!!!♡</p>
+        </article>
+        <button class="primary-btn hidden" id="finalButton">One final surprise <span>♡</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="finale">
+      <div class="section-content final-content">
+        <div class="final-flower">✿</div>
+        <p class="eyebrow">AND THAT'S NOT ALL...</p>
+        <h2>Keep shining,<br><span class="person-name italic">Emma</span>.</h2>
+        <p class="final-message">Here's to more laughter, more adventures, more late-night talks, and a million more memories.</p>
+        <p class="big-wish">Happy Birthday! ♡</p>
+        <div class="final-hearts">♡ ✧ ♡ ✿ ♡</div>
+        <button class="text-btn" id="replayButton">Experience it again ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="birthdayMusic" loop>
+    <source src="Song.mp3.mp3" type="audio/mpeg">
+  </audio>
+</body>
+</html>
